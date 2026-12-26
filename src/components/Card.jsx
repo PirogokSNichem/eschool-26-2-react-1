@@ -1,13 +1,13 @@
 function Card({ title, description, color, children }) {
   return (
-    <div
+    <article
       className="info-card"
-      style={{ backgroundColor: color }}
+      style={{ backgroundColor: color || '#ffffff' }}
     >
       <h3>{title}</h3>
       <p>{description}</p>
       {children}
-    </div>
+    </article>
   );
 }
 
